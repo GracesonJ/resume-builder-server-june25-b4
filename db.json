@@ -1,0 +1,313 @@
+{
+  "all-resumes": [
+    {
+      "id": "ae16",
+      "profesionalData": {
+        "name": "Graceson J",
+        "jobTitle": "Web Developer",
+        "location": "Kakkanad",
+        "email": "gracesonjjohnson@gmail.com",
+        "phone": "7894561230",
+        "github": "gracesonjjohnson@gmail.com",
+        "linkedin": "gracesonjjohnson@gmail.com",
+        "portfolio": "gracesonjjohnson@gmail.com"
+      },
+      "educationData": {
+        "course": "B.Tech",
+        "college": "SRM",
+        "university": "SRM",
+        "year": "2025"
+      },
+      "experience": {
+        "jobRole": "MERN FULL STACK",
+        "company": "LUMINAR",
+        "jobLocation": "Kakkanad",
+        "duration": "6Months"
+      },
+      "skill": [
+        "HTML",
+        "CSS",
+        "JAVASCRIPT",
+        "REACT",
+        "MONGODB"
+      ],
+      "summary": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book."
+    },
+    {
+      "id": "fbc4",
+      "profesionalData": {
+        "name": "Graceson J",
+        "jobTitle": "Web Developer",
+        "location": "Kakkanad",
+        "email": "gracesonjjohnson@gmail.com",
+        "phone": "7894561230",
+        "github": "gracesonjjohnson@gmail.com",
+        "linkedin": "gracesonjjohnson@gmail.com",
+        "portfolio": "gracesonjjohnson@gmail.com"
+      },
+      "educationData": {
+        "course": "B.Tech",
+        "college": "SRM",
+        "university": "SRM",
+        "year": "2025"
+      },
+      "experience": {
+        "jobRole": "MERN FULL STACK",
+        "company": "LUMINAR",
+        "jobLocation": "Kakkanad",
+        "duration": "6Months"
+      },
+      "skill": [
+        "HTML",
+        "CSS",
+        "JAVASCRIPT",
+        "REACT",
+        "MONGODB"
+      ],
+      "summary": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book."
+    },
+    {
+      "id": "3835",
+      "profesionalData": {
+        "name": "svs",
+        "jobTitle": "svs",
+        "location": "sdvdsv",
+        "email": "sdvs",
+        "phone": "dv",
+        "github": "sdv",
+        "linkedin": "s",
+        "portfolio": "vdsv"
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skill": [],
+      "summary": ""
+    },
+    {
+      "id": "9253",
+      "profesionalData": {
+        "name": "svs",
+        "jobTitle": "sv",
+        "location": "sdvds",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skill": [],
+      "summary": ""
+    },
+    {
+      "id": "52b2",
+      "profesionalData": {
+        "name": "vdsv",
+        "jobTitle": "dsv",
+        "location": "sdvsdv",
+        "email": "sdv",
+        "phone": "sdv",
+        "github": "sdv",
+        "linkedin": "sdv",
+        "portfolio": "sdv"
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skill": [],
+      "summary": ""
+    },
+    {
+      "id": "91e5",
+      "profesionalData": {
+        "name": "sdv",
+        "jobTitle": "sdv",
+        "location": "sdv",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skill": [],
+      "summary": ""
+    },
+    {
+      "id": "c2d5",
+      "profesionalData": {
+        "name": "sdv",
+        "jobTitle": "sdv",
+        "location": "sdvds",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skill": [],
+      "summary": ""
+    },
+    {
+      "id": "ca5b",
+      "profesionalData": {
+        "name": "scvs",
+        "jobTitle": "sv",
+        "location": "sdvds",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skill": [],
+      "summary": "d"
+    },
+    {
+      "id": "5b7e",
+      "profesionalData": {
+        "name": "Graceson j",
+        "jobTitle": "dfb",
+        "location": "dfbdf",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skill": [],
+      "summary": ""
+    },
+    {
+      "id": "227e",
+      "profesionalData": {
+        "name": "France",
+        "jobTitle": "fdb",
+        "location": "dfbdfb",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skill": [],
+      "summary": "fbdf"
+    },
+    {
+      "id": "fe01",
+      "profesionalData": {
+        "name": "Graceson J",
+        "jobTitle": "sdvsv",
+        "location": "sdvsd",
+        "email": "",
+        "phone": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "jobLocation": "",
+        "duration": ""
+      },
+      "skill": [],
+      "summary": ""
+    }
+  ]
+}
